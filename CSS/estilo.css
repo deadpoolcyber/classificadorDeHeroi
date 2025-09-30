@@ -1,0 +1,157 @@
+/* =============================
+   Reset / Layout global
+   ============================= */
+body {
+    display: flex;
+    justify-content: center;     /* Centraliza horizontalmente */
+    align-items: center;         /* Centraliza verticalmente */
+    min-height: 100vh;           /* Preenche a altura total da tela */
+    background-color: #000000;   /* Fundo preto */
+    color: #fff;                 /* Texto branco */
+    font-family: 'Press Start 2P', cursive; /* Fonte estilo retrô */
+}
+
+.container {
+    text-align: center;          /* Centraliza textos */
+    width: 90%;                  /* Responsivo */
+    max-width: 800px;            /* Limite do container */
+}
+
+/* =============================
+   Logo do Game
+   ============================= */
+.game-logo img {
+    width: 200px;                /* Ajuste o tamanho */
+    margin-bottom: 20px;         /* Espaço entre logo e título */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;          /* Centraliza horizontalmente */
+}
+
+/* =============================
+   Seleção dos heróis
+   ============================= */
+.hero-selection {
+    display: flex;
+    flex-wrap: wrap;             /* Quebra em múltiplas linhas */
+    justify-content: center;     /* Centraliza as imagens */
+    gap: 10px;                   /* Espaço entre imagens */
+    margin-bottom: 20px;
+}
+
+.hero-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;           /* Ajusta imagem sem distorcer */
+    cursor: pointer;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.hero-img:hover {
+    transform: scale(1.1);       /* Aumenta ao passar o mouse */
+}
+
+.hero-img.selected {
+    border-color: #00ff00;       /* Destaque do herói selecionado */
+}
+
+/* =============================
+   Formulário de entrada
+   ============================= */
+.hero-form {
+    display: flex;
+    flex-direction: column;      /* Campos em coluna */
+    align-items: center;         /* Centraliza inputs */
+    margin-bottom: 20px;
+}
+
+.hero-form label {
+    display: block;
+    margin-top: 10px;
+}
+
+.hero-form input {
+    width: 50%;
+    padding: 5px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+}
+
+/* Botão de gerar classificação */
+#generateCard {
+    margin-top: 15px;            /* Espaço acima */
+    padding: 10px 20px;
+    font-family: inherit;
+    color: yellow;
+    cursor: pointer;
+    background-color: #0010a2;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+}
+
+#generateCard:hover {
+    background-color: #0007cc;   /* Cor ao passar mouse */
+}
+
+/* =============================
+   Card do herói
+   ============================= */
+.hero-card {
+    display: flex;               /* Layout horizontal */
+    align-items: center;         /* Alinha verticalmente */
+    justify-content: space-between;
+    width: 600px;
+    height: 300px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #000000;   /* Fundo preto */
+    border-radius: 15px;
+    box-shadow: 0 0 15px #000;
+    color: #fff;
+    text-align: center;
+}
+
+/* Imagem do herói (esquerda) */
+.hero-card .hero-img-section {
+    flex: 1;                     /* Ocupa 1/3 do card */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-card .hero-img-section img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Informações do herói (centro) */
+.hero-card .hero-info {
+    flex: 1;                     /* Ocupa 1/3 do card */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 10px;
+}
+
+/* Classificação do herói (direita) */
+.hero-card .hero-classificacao {
+    flex: 1;                     /* Ocupa 1/3 do card */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-card .hero-classificacao img {
+    width: 80px;
+    height: 80px;
+    margin-top: 5px;
+}

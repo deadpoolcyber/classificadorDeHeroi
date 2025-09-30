@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Configuração do tipo de documento e idioma -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Importação de CSS externo -->
+    <link rel="stylesheet" href="./CSS/reset.css"> <!-- Reset de estilos -->
+    <link rel="stylesheet" href="./CSS/estilo.css"> <!-- Estilos principais -->
+
+    <!-- Importação de fontes do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <title>Classificador de Hero</title>
+</head>
+<body>
+
+    <!-- Container principal -->
+    <div class="container">
+        
+        <div class="game-logo">
+        <img src="./img-hero/logo-game.png" alt="Logo do Game">
+        </div>
+
+        <h1>Selecione o seu Hero:</h1>
+
+        <!-- Área das imagens dos heróis -->
+        <div class="hero-selection" id="heroSelection"></div>
+
+        <!-- Formulário para nome, nível e XP -->
+        <div class="hero-form">
+            <label>Nome do Hero:</label>
+            <input type="text" id="heroName" placeholder="Digite o nome do seu Hero:">
+
+            <label>Level:</label>
+            <input type="number" id="heroLevel" min="1" value="1">
+
+            <label>Experiência:</label>
+            <input type="number" id="heroXP" min="0" value="0">
+
+            <button id="generateCard">Gerar Classificação</button>
+        </div>
+
+        <!-- Área do card do herói -->
+        <div class="hero-card" id="heroCard"></div>
+    </div>
+
+    <!-- Script do jogo -->
+    <script src="./JavaScript/engine.js"></script>
+</body>
+</html>
